@@ -1,75 +1,44 @@
-# Biznes-ID: Alternativ Kredit Score for Micro & Small Businesses
+# IDBridge
 
-İDDA Hakaton layihəsi - Kiçik bizneslər üçün alternativ kredit scoring sistemi.
+Website for **BizScore**, a hackathon concept for alternative credit scoring of micro and small businesses in Azerbaijan. The idea: use business activity that banks do not normally see to produce a 0–100 Business Stability Score.
 
-## 🚀 Layihə Haqqında
+**Live site:** https://idbridge.vercel.app
 
-Biznes-ID, Azərbaycanda kiçik bizneslərin bank sistemində görünməyən dövriyyələrini analiz edərək, alternativ məlumatlar əsasında 0-100 arası "Business Stability Score" çıxaran sistemdir.
+This repository contains the presentation website only. It has no backend and does not calculate real scores.
 
-## 🛠 Texnologiyalar
+## Pages
 
-- **React 18** - UI framework
-- **Vite** - Build tool
-- **Tailwind CSS** - Styling
-- **Responsive Design** - 320px, 480px, 576px, 768px, 992px, 1024px, 1200px breakpoints
+Home, About, Services, Features, Solutions, Help, FAQ, Terms, Privacy and Cookies. The home page explains the problem, the solution, how scoring would work, a worked example and the system architecture.
 
-## 📦 Quraşdırma
+## Tech stack
+
+React 18 · React Router 6 · Vite 5 · Tailwind CSS 3
+
+## Getting started
 
 ```bash
-# Dependencies quraşdır
+git clone https://github.com/nurlancoder/IDBridge.git
+cd IDBridge
 npm install
-
-# Development server işə sal
 npm run dev
-
-# Production build
-npm run build
 ```
 
-## 📁 Qovluq Strukturu
+| Command | What it does |
+|---|---|
+| `npm run dev` | Development server |
+| `npm run build` | Production build in `dist/` |
+| `npm run preview` | Serve the production build locally |
 
-```
-biznes-id/
-├── src/
-│   ├── components/
-│   │   ├── Hero.jsx
-│   │   ├── Problem.jsx
-│   │   ├── Solution.jsx
-│   │   ├── HowItWorks.jsx
-│   │   ├── Example.jsx
-│   │   ├── ValueProposition.jsx
-│   │   ├── CompetitiveAdvantage.jsx
-│   │   ├── CTA.jsx
-│   │   └── Footer.jsx
-│   ├── App.jsx
-│   ├── main.jsx
-│   └── index.css
-├── index.html
-├── package.json
-├── vite.config.js
-├── tailwind.config.js
-└── postcss.config.js
+## Project structure
+
+```text
+src/
+  App.jsx         Routes
+  components/     Navbar, footer and home page sections
+  pages/          One file per route
+vercel.json       Deployment settings
 ```
 
-## 🎨 Xüsusiyyətlər
+## License
 
-- ✅ Tam responsiv dizayn
-- ✅ Professional SVG ikonlar
-- ✅ Modern gradient və animasiyalar
-- ✅ Aydın və anlaşıqlı UI/UX
-- ✅ Hakaton üçün ideal format
-
-## 📱 Responsive Breakpoints
-
-- 320px - Mobil (kiçik)
-- 480px - Mobil (böyük)
-- 576px - Tablet (kiçik)
-- 768px - Tablet
-- 992px - Desktop (kiçik)
-- 1024px - Desktop
-- 1200px - Desktop (böyük)
-
-## 🎯 İstifadə
-
-Layihə hazır vəzifədədir. Development server işə saldıqdan sonra brauzerdə açıla bilər.
-
+MIT. See [LICENSE](LICENSE).
